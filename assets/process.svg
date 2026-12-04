@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="How I work: understand, design, build, test, launch, support">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#070b1a"/><stop offset="1" stop-color="#101a38"/></linearGradient>
+    <linearGradient id="track" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <clipPath id="clip"><rect width="1200" height="190" rx="22"/></clipPath>
+    <style>
+      .head { font: 700 15px 'Segoe UI', Arial, sans-serif; fill: #64748b; letter-spacing: 4px; }
+      .t { font: 700 17px 'Segoe UI', Arial, sans-serif; fill: #f1f5f9; text-anchor: middle; }
+      .s { font: 400 13px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; text-anchor: middle; }
+      .n { font: 700 14px 'Cascadia Code', Consolas, monospace; fill: #070b1a; text-anchor: middle; }
+      .runner { animation: run 7s cubic-bezier(.6,0,.4,1) infinite; }
+      @keyframes run { 0% { transform: translateX(0); } 100% { transform: translateX(1000px); } }
+      .dot { animation: ping 7s infinite; transform-box: fill-box; transform-origin: center; }
+      .d2 { animation-delay: 1.4s; } .d3 { animation-delay: 2.8s; } .d4 { animation-delay: 4.2s; } .d5 { animation-delay: 5.6s; } .d6 { animation-delay: 6.9s; }
+      @keyframes ping { 0%, 8% { transform: scale(1.35); } 20%, 100% { transform: scale(1); } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="190" fill="url(#bg)"/>
+    <text x="40" y="40" class="head">HOW I WORK</text>
+    <rect x="100" y="86" width="1000" height="4" rx="2" fill="url(#track)" opacity=".35"/>
+    <g class="runner"><circle cx="100" cy="88" r="7" fill="#fff"/><circle cx="100" cy="88" r="16" fill="#fff" opacity=".15"/></g>
+    <g>
+      <circle class="dot" cx="100" cy="88" r="17" fill="#38bdf8"/><text x="100" y="93" class="n">1</text>
+      <text x="100" y="134" class="t">Understand</text><text x="100" y="156" class="s">your process &amp; goals</text>
+      <circle class="dot d2" cx="300" cy="88" r="17" fill="#60a5fa"/><text x="300" y="93" class="n">2</text>
+      <text x="300" y="134" class="t">Design</text><text x="300" y="156" class="s">screens, data, flow</text>
+      <circle class="dot d3" cx="500" cy="88" r="17" fill="#818cf8"/><text x="500" y="93" class="n">3</text>
+      <text x="500" y="134" class="t">Build</text><text x="500" y="156" class="s">in small, visible steps</text>
+      <circle class="dot d4" cx="700" cy="88" r="17" fill="#a78bfa"/><text x="700" y="93" class="n">4</text>
+      <text x="700" y="134" class="t">Test</text><text x="700" y="156" class="s">automated &amp; real-world</text>
+      <circle class="dot d5" cx="900" cy="88" r="17" fill="#e879f9"/><text x="900" y="93" class="n">5</text>
+      <text x="900" y="134" class="t">Launch</text><text x="900" y="156" class="s">hosting, installers, training</text>
+      <circle class="dot d6" cx="1100" cy="88" r="17" fill="#f472b6"/><text x="1100" y="93" class="n">6</text>
+      <text x="1100" y="134" class="t">Support</text><text x="1100" y="156" class="s">updates that never break data</text>
+    </g>
+  </g>
+</svg>

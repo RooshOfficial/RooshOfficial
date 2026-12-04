@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="What I build: web platforms, desktop software, mobile apps, hardware tools, data and AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset="1" stop-color="#101a38"/></linearGradient>
+    <clipPath id="clip"><rect width="1200" height="300" rx="22"/></clipPath>
+    <style>
+      .card { animation: rise .9s cubic-bezier(.2,.8,.2,1) both; }
+      .c2 { animation-delay: .15s; } .c3 { animation-delay: .3s; } .c4 { animation-delay: .45s; } .c5 { animation-delay: .6s; }
+      @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+      .glow { animation: glow 4s ease-in-out infinite; }
+      .c2 .glow { animation-delay: -.8s; } .c3 .glow { animation-delay: -1.6s; } .c4 .glow { animation-delay: -2.4s; } .c5 .glow { animation-delay: -3.2s; }
+      @keyframes glow { 0%,100% { stroke-opacity: .25; } 50% { stroke-opacity: .9; } }
+      .h { font: 700 21px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #f1f5f9; }
+      .p { font: 400 14.5px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #94a3b8; }
+      .k { font: 600 12px 'Cascadia Code', Consolas, monospace; letter-spacing: 2px; }
+      .head { font: 700 15px 'Segoe UI', Arial, sans-serif; fill: #64748b; letter-spacing: 4px; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <text x="40" y="44" class="head">WHAT I BUILD</text>
+
+    <g transform="translate(40 66)"><g class="card">
+      <rect class="glow" width="208" height="200" rx="16" fill="#0b1226" stroke="#38bdf8" stroke-width="1.5"/>
+      <circle cx="40" cy="44" r="22" fill="#38bdf8" fill-opacity=".15"/>
+      <g transform="translate(26 32)" fill="none" stroke="#38bdf8" stroke-width="2"><rect width="28" height="22" rx="3"/><path d="M0 7H28M5 3.5h.01M9 3.5h.01"/></g>
+      <text x="20" y="98" class="h">Web Platforms</text>
+      <text class="p"><tspan x="20" y="126">Learning, booking and</tspan><tspan x="20" y="146">management systems,</tspan><tspan x="20" y="166">secure and scalable.</tspan></text>
+      <text x="20" y="188" class="k" fill="#38bdf8">LARAVEL · DJANGO</text>
+    </g></g>
+
+    <g transform="translate(268 66)"><g class="card c2">
+      <rect class="glow" width="208" height="200" rx="16" fill="#0b1226" stroke="#a78bfa" stroke-width="1.5"/>
+      <circle cx="40" cy="44" r="22" fill="#a78bfa" fill-opacity=".15"/>
+      <g transform="translate(25 31)" fill="none" stroke="#a78bfa" stroke-width="2"><rect width="30" height="20" rx="2"/><path d="M10 26h10M15 20v6"/></g>
+      <text x="20" y="98" class="h">Desktop Software</text>
+      <text class="p"><tspan x="20" y="126">Point of sale, attendance,</tspan><tspan x="20" y="146">bookings and finance —</tspan><tspan x="20" y="166">fully offline, backed up.</tspan></text>
+      <text x="20" y="188" class="k" fill="#a78bfa">PYTHON · QT</text>
+    </g></g>
+
+    <g transform="translate(496 66)"><g class="card c3">
+      <rect class="glow" width="208" height="200" rx="16" fill="#0b1226" stroke="#f472b6" stroke-width="1.5"/>
+      <circle cx="40" cy="44" r="22" fill="#f472b6" fill-opacity=".15"/>
+      <g transform="translate(31 29)" fill="none" stroke="#f472b6" stroke-width="2"><rect width="18" height="30" rx="4"/><path d="M7 25h4"/></g>
+      <text x="20" y="98" class="h">Mobile Apps</text>
+      <text class="p"><tspan x="20" y="126">Android and iOS apps</tspan><tspan x="20" y="146">that share data with</tspan><tspan x="20" y="166">your desktop systems.</tspan></text>
+      <text x="20" y="188" class="k" fill="#f472b6">REACT NATIVE · TS</text>
+    </g></g>
+
+    <g transform="translate(724 66)"><g class="card c4">
+      <rect class="glow" width="208" height="200" rx="16" fill="#0b1226" stroke="#fbbf24" stroke-width="1.5"/>
+      <circle cx="40" cy="44" r="22" fill="#fbbf24" fill-opacity=".15"/>
+      <g transform="translate(26 32)" fill="none" stroke="#fbbf24" stroke-width="2"><rect x="4" y="4" width="20" height="16" rx="2"/><path d="M0 9h4M0 15h4M24 9h4M24 15h4M10 0v4M18 0v4M10 20v4M18 20v4"/></g>
+      <text x="20" y="98" class="h">Hardware &amp; Tools</text>
+      <text class="p"><tspan x="20" y="126">Utilities that talk to</tspan><tspan x="20" y="146">printers, scanners and</tspan><tspan x="20" y="166">devices over USB / LAN.</tspan></text>
+      <text x="20" y="188" class="k" fill="#fbbf24">USB · SNMP · QR</text>
+    </g></g>
+
+    <g transform="translate(952 66)"><g class="card c5">
+      <rect class="glow" width="208" height="200" rx="16" fill="#0b1226" stroke="#34d399" stroke-width="1.5"/>
+      <circle cx="40" cy="44" r="22" fill="#34d399" fill-opacity=".15"/>
+      <g transform="translate(26 30)" fill="none" stroke="#34d399" stroke-width="2"><path d="M2 26V16M10 26V8M18 26V12M26 26V2"/></g>
+      <text x="20" y="98" class="h">Data &amp; AI</text>
+      <text class="p"><tspan x="20" y="126">Dashboards, reports</tspan><tspan x="20" y="146">and computer-vision</tspan><tspan x="20" y="166">research.</tspan></text>
+      <text x="20" y="188" class="k" fill="#34d399">PANDAS · PYTORCH</text>
+    </g></g>
+  </g>
+</svg>
